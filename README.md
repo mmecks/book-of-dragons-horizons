@@ -25,8 +25,6 @@ Optional resource packs like animations, UI packs, etc need to be enabled in res
 OpenCL version (experimental) -DO NOT USE UNLESS YOU KNOW WHAT YOU'RE DOING- uses C2ME's experimental OpenCL acceleration (your GPU accelerates chunk generation.) In order for this to work, you NEED to use Java 25 with Java compatibility checks disabled in Prism. Modrinth requires Java 25 to be installed, then selected in instance settings. If your game fails to start, you are either on the wrong Java version, or your hardware isn't compatible.
 In testing, this decreased chunk generation time with Chunky by ~2.2x compared to base C2ME.
 
-ENSURE AZURELIB IS SET TO VERSION 3.20. Book of Dragons will not work with any other version.
-
 All mods, shaders and resource packs belong to their original authors. HUGE credit to MrMagister for the amazing mod that is Book of Dragons.
 
 Big credits to Ihsbbsv. This modpack is inspired by and based on their modpack, Book of Dragons (Performance) https://www.curseforge.com/minecraft/modpacks/book-of-dragons-performance
